@@ -28,6 +28,14 @@ set are described below.
 | CPU in Chromium's AudioWorklet, stereo 48 kHz | under 15% of one M4 core | 1.55% | pass |
 | Latency | 20 ms or less | 384 + 128 samples, 10.7 ms at 48 kHz | pass |
 
+The real test set is not fully blind. The v2 fix (training on examples low-passed after the damage) was chosen
+after looking once at v1's per-file results on it. The fix is generic and nothing was tuned on test, but the set
+had been seen. Part of the lower hiss floor on real rips may be treble the model took for hiss: the same mistake
+shows up on clean music below. The listening test is what can tell the two apart.
+
+Some of the 12 listening-test clips come from files the model barely changes (few clicks, or nothing above
+4-5 kHz), so on those clips a choice is close to a coin flip.
+
 The clean clips that fail are quiet in the treble. The model takes part of that treble for hiss (error close to the
 music level above 2 kHz). In the worst clip the rumble filter switches on under bass. Turn the option on for rips
 that need it, not for music that is already clean.
