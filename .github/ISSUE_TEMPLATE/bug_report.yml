@@ -1,0 +1,23 @@
+name: Bad result
+description: Clicks or hiss left in, music damaged, or clean audio changed
+labels: [bug]
+body:
+  - type: textarea
+    id: file
+    attributes:
+      label: The recording
+      description: Source (vinyl, shellac, tape, clean digital), format, sample rate, and where it came from. Don't attach music you don't own the rights to.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What went wrong
+      description: e.g. clicks left in at 1:20, cymbals sound dull, quiet passages pump.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Where you ran it (the worklet in a browser and which one, onnxruntime in Python, an app).

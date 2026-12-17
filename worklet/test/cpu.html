@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><title>cpu</title>
+<script>
+const PASS = `registerProcessor("pass", class extends AudioWorkletProcessor {
+  process(i, o) { for (let c = 0; c < o[0].length; c++) o[0][c].set(i[0][c] || i[0][0]); return true; } });`;
+async function render(name, sec) {
+  const sr = 48000, ctx = new OfflineAudioContext(2, sec * sr, sr);
+  if (name === "pass") await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([PASS], { type: "text/javascript" })));
+  else await ctx.audioWorklet.addModule("/decrackle.js");
+  const buf = ctx.createBuffer(2, sec * sr, sr);
+  for (let c = 0; c < 2; c++) { const d = buf.getChannelData(c); for (let i = 0; i < d.length; i++) d[i] = 0.3 * Math.sin(i * 0.01 * (c + 1)) + 0.05 * (Math.random() - 0.5); }
+  const src = ctx.createBufferSource(); src.buffer = buf;
+  const node = new AudioWorkletNode(ctx, name === "pass" ? "pass" : "lvw-decrackle", { outputChannelCount: [2] });
+  let failed = null;
+  node.onprocessorerror = (e) => { failed = e.message || "processor error"; };
+  src.connect(node).connect(ctx.destination); src.start();
+  const t0 = performance.now(); const out = await ctx.startRendering(); const ms = performance.now() - t0;
+  const y = out.getChannelData(0); let e = 0; for (let i = sr; i < y.length; i++) e += y[i] * y[i];
+  if (failed || !(e > 0)) throw new Error(`${name}: ${failed || "silent output"}`);
+  return ms;
+}
+window.run = async () => {
+  const sec = 60;
+  await render("model", 2); await render("pass", 2);           // warm up
+  const model = await render("model", sec), pass = await render("pass", sec);
+  return { seconds_audio: sec, model_ms: model, passthrough_ms: pass, core_fraction: +((model - pass) / (sec * 1000)).toFixed(4),
+           ua: navigator.userAgent };
+};
+</script>

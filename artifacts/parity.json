@@ -1,0 +1,23 @@
+{
+ "damage": [
+  "clicks",
+  "fine_crackle",
+  "real"
+ ],
+ "offline_vs_stream_max_abs": 7.25295483299318e-08,
+ "lvw-decrackle.onnx": {
+  "max_abs": 1.0241944498751154e-07,
+  "si_sdr_vs_torch_db": 128.54160121885778,
+  "size_bytes": 1303815
+ },
+ "lvw-decrackle-fp16.onnx": {
+  "max_abs": 0.0004567063479748723,
+  "si_sdr_vs_torch_db": 63.67790559287695,
+  "size_bytes": 667950
+ },
+ "lvw-decrackle-int8.onnx": {
+  "max_abs": 0.0007797474560520407,
+  "si_sdr_vs_torch_db": 46.696143933829184,
+  "size_bytes": 1152342
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "dev_input_clicks_per_min": 46.382410353893825,
+ "chosen": {
+  "width": 5,
+  "k": 15,
+  "scale_win": 1001,
+  "dev_clicks_per_min": 59.25833285262211,
+  "clean_si_sdr_mean": 33.905485301350794,
+  "clean_si_sdr_worst": 21.546165489174683
+ },
+ "sweep": [
+  {
+   "width": 5,
+   "k": 6,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 60.072554464358234,
+   "clean_si_sdr_mean": 33.282047006673956,
+   "clean_si_sdr_worst": 19.60304790586017
+  },
+  {
+   "width": 5,
+   "k": 6,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 62.80939656962139,
+   "clean_si_sdr_mean": 32.50594643964289,
+   "clean_si_sdr_worst": 16.842003900741155
+  },
+  {
+   "width": 5,
+   "k": 10,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 59.335712359095076,
+   "clean_si_sdr_mean": 33.58895154050033,
+   "clean_si_sdr_worst": 20.493940205894447
+  },
+  {
+   "width": 5,
+   "k": 10,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 62.1251860433056,
+   "clean_si_sdr_mean": 32.59350590546624,
+   "clean_si_sdr_worst": 17.136308900121954
+  },
+  {
+   "width": 5,
+   "k": 15,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 59.25833285262211,
+   "clean_si_sdr_mean": 33.905485301350794,
+   "clean_si_sdr_worst": 21.546165489174683
+  },
+  {
+   "width": 5,
+   "k": 15,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 61.80939656962139,
+   "clean_si_sdr_mean": 32.66701978707178,
+   "clean_si_sdr_worst": 17.387567062435267
+  },
+  {
+   "width": 5,
+   "k": 25,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 59.679385484201056,
+   "clean_si_sdr_mean": 34.28491642100285,
+   "clean_si_sdr_worst": 22.790831228735996
+  },
+  {
+   "width": 5,
+   "k": 25,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 62.1251860433056,
+   "clean_si_sdr_mean": 32.79726195278745,
+   "clean_si_sdr_worst": 17.758353355116455
+  },
+  {
+   "width": 5,
+   "k": 40,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 60.784648642095796,
+   "clean_si_sdr_mean": 34.60134417132601,
+   "clean_si_sdr_worst": 23.76810912206111
+  },
+  {
+   "width": 5,
+   "k": 40,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 62.283080780147706,
+   "clean_si_sdr_mean": 32.97088316568226,
+   "clean_si_sdr_worst": 18.314189046711157
+  },
+  {
+   "width": 11,
+   "k": 6,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 218.24960140822105,
+   "clean_si_sdr_mean": 24.68234261685648,
+   "clean_si_sdr_worst": 17.751898203831477
+  },
+  {
+   "width": 11,
+   "k": 6,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 216.1133188750084,
+   "clean_si_sdr_mean": 23.046924018854956,
+   "clean_si_sdr_worst": 15.381928947470422
+  },
+  {
+   "width": 11,
+   "k": 10,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 174.93381193453683,
+   "clean_si_sdr_mean": 25.782123079866086,
+   "clean_si_sdr_worst": 19.01666646624955
+  },
+  {
+   "width": 11,
+   "k": 10,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 186.27434933574665,
+   "clean_si_sdr_mean": 23.773885026034286,
+   "clean_si_sdr_worst": 16.522762199685367
+  },
+  {
+   "width": 11,
+   "k": 15,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 145.77591719769472,
+   "clean_si_sdr_mean": 26.681660941505264,
+   "clean_si_sdr_worst": 19.96921014196111
+  },
+  {
+   "width": 11,
+   "k": 15,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 157.32698091469402,
+   "clean_si_sdr_mean": 24.487125813814064,
+   "clean_si_sdr_worst": 17.82559912553323
+  },
+  {
+   "width": 11,
+   "k": 25,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 106.95855986206243,
+   "clean_si_sdr_mean": 27.838341599037904,
+   "clean_si_sdr_worst": 20.75571913988564
+  },
+  {
+   "width": 11,
+   "k": 25,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 112.27434933574663,
+   "clean_si_sdr_mean": 25.45342130717851,
+   "clean_si_sdr_worst": 18.59921258574164
+  },
+  {
+   "width": 11,
+   "k": 40,
+   "scale_win": 1001,
+   "dev_clicks_per_min": 83.77278147379856,
+   "clean_si_sdr_mean": 28.825647610233442,
+   "clean_si_sdr_worst": 21.139619597877385
+  },
+  {
+   "width": 11,
+   "k": 40,
+   "scale_win": 4001,
+   "dev_clicks_per_min": 83.37647676974521,
+   "clean_si_sdr_mean": 26.426490911298895,
+   "clean_si_sdr_worst": 18.903658700678847
+  }
+ ]
+}

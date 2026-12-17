@@ -1,0 +1,11 @@
+name: Idea
+description: A kind of damage, source or app integration the model should handle
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What and why
+      description: Real examples help most.
+    validations:
+      required: true

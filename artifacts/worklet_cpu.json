@@ -1,0 +1,7 @@
+{
+ "seconds_audio": 60,
+ "model_ms": 960.0999999642372,
+ "passthrough_ms": 29.600000023841858,
+ "core_fraction": 0.0155,
+ "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36"
+}

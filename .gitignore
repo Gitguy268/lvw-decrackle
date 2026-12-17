@@ -1,0 +1,15 @@
+# audio, arrays, checkpoints and exports: published on Hugging Face, never in git
+raw/
+data/
+runs/
+logs/
+export/
+abx/
+.cache/
+.venv/
+__pycache__/
+worklet/node_modules/
+worklet/kernel/matvec.wasm
+._*
+.DS_Store
+hf/stage/

@@ -1,0 +1,1849 @@
+{
+ "system": "runs/main/step4000.pt",
+ "split": "test",
+ "synthetic": [
+  {
+   "in": 0.29360159041633294,
+   "out": 9.919429777176926,
+   "damage": [
+    "clicks",
+    "real"
+   ]
+  },
+  {
+   "in": 6.602952970493123,
+   "out": 8.136593840373624,
+   "damage": [
+    "clicks",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 8.153675933626063,
+   "out": 14.642148846475035,
+   "damage": [
+    "clicks",
+    "crackle"
+   ]
+  },
+  {
+   "in": 6.866759241802868,
+   "out": 7.67873437537768,
+   "damage": [
+    "crackle",
+    "fine_crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 16.463839923403757,
+   "out": 22.885612289670693,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 4.416221970863273,
+   "out": 8.727213757321131,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 19.31373257316543,
+   "out": 23.59789001594754,
+   "damage": [
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 8.245299621307895,
+   "out": 15.087962088321252,
+   "damage": [
+    "crackle",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 28.720834911242804,
+   "out": 23.279539569804207,
+   "damage": [
+    "fine_crackle",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 9.254729911185335,
+   "out": 13.881471304585311,
+   "damage": [
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 21.559537800022227,
+   "out": 27.311690436171023,
+   "damage": [
+    "clicks",
+    "pink",
+    "scratch"
+   ]
+  },
+  {
+   "in": 11.748412304808436,
+   "out": 12.996539244392597,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 1.938732521861378,
+   "out": 7.38184784722085,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 11.755984894162012,
+   "out": 12.754236431875373,
+   "damage": [
+    "fine_crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 22.424123964382666,
+   "out": 22.221360478253125,
+   "damage": [
+    "clicks",
+    "real"
+   ]
+  },
+  {
+   "in": 13.881778170948351,
+   "out": 16.913121602908877,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss",
+    "rumble"
+   ]
+  },
+  {
+   "in": 17.90524836113929,
+   "out": 19.614569269151797,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "tape_hiss",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 10.071225427969935,
+   "out": 12.3060609099935,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": -1.4747771641331573,
+   "out": 3.702216611785452,
+   "damage": [
+    "crackle",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 14.978484144652281,
+   "out": 16.345745847208153,
+   "damage": [
+    "tape_hiss",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 12.944613520317036,
+   "out": 12.977086419128476,
+   "damage": [
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 16.834536346537583,
+   "out": 16.333112284902455,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "scratch"
+   ]
+  },
+  {
+   "in": 15.952362889631972,
+   "out": 15.8918110525346,
+   "damage": [
+    "real"
+   ]
+  },
+  {
+   "in": 2.7365369476571577,
+   "out": 3.0204057919397114,
+   "damage": [
+    "crackle",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 19.0805481919721,
+   "out": 20.86242001251121,
+   "damage": [
+    "crackle",
+    "tape_hiss",
+    "scratch"
+   ]
+  },
+  {
+   "in": 7.829074756075936,
+   "out": 15.393185055629603,
+   "damage": [
+    "clicks",
+    "rumble",
+    "scratch"
+   ]
+  },
+  {
+   "in": 8.78799450714618,
+   "out": 9.40367060494571,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "rumble"
+   ]
+  },
+  {
+   "in": 16.214503955117642,
+   "out": 17.90222442338713,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 15.56564981359183,
+   "out": 16.832335873807875,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 9.356935663704926,
+   "out": 15.465859702424737,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 15.974574576134223,
+   "out": 16.789257701491312,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 2.3206976327000315,
+   "out": 5.960837957194995,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "pink",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 6.816457296567861,
+   "out": 11.118408553466072,
+   "damage": [
+    "clicks",
+    "crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 35.010554657813586,
+   "out": 27.94315796999051,
+   "damage": [
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 25.365343662169032,
+   "out": 27.03452220701701,
+   "damage": [
+    "clicks",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 16.05118496967604,
+   "out": 16.878930750355426,
+   "damage": [
+    "clicks",
+    "real"
+   ]
+  },
+  {
+   "in": 11.713382818862637,
+   "out": 16.794647316506076,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "tape_hiss",
+    "rumble"
+   ]
+  },
+  {
+   "in": 22.354367803201498,
+   "out": 27.826856356192053,
+   "damage": [
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 9.569191052245284,
+   "out": 12.151505304322555,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 18.142450166135383,
+   "out": 17.73117195173808,
+   "damage": [
+    "pink"
+   ]
+  },
+  {
+   "in": 10.090204586460773,
+   "out": 11.069691758332914,
+   "damage": [
+    "clicks",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 6.035469883513851,
+   "out": 10.26178811391741,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 15.788589187950615,
+   "out": 21.735285621621465,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 20.12527943612572,
+   "out": 20.92844823852445,
+   "damage": [
+    "clicks",
+    "real"
+   ]
+  },
+  {
+   "in": 3.4387585839894976,
+   "out": 5.029979430923356,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 20.84731812307634,
+   "out": 26.348140688381786,
+   "damage": [
+    "clicks",
+    "pink"
+   ]
+  },
+  {
+   "in": 8.4451485964772,
+   "out": 12.704320963320301,
+   "damage": [
+    "clicks",
+    "pink",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 10.198422629754493,
+   "out": 13.785326799096287,
+   "damage": [
+    "clicks",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 20.31264007611491,
+   "out": 20.695604391206675,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "rumble"
+   ]
+  },
+  {
+   "in": 2.7834969597323904,
+   "out": 3.9863616448406374,
+   "damage": [
+    "clicks",
+    "rumble"
+   ]
+  },
+  {
+   "in": 7.368584079030102,
+   "out": 10.614896684660698,
+   "damage": [
+    "clicks",
+    "crackle",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 5.071571613050954,
+   "out": 11.678117575813323,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 23.928743642373448,
+   "out": 27.355195087692046,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 8.36595758561121,
+   "out": 12.143542100801668,
+   "damage": [
+    "crackle",
+    "tape_hiss",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": -0.4977361623342891,
+   "out": 7.508189232822591,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 39.27884412542847,
+   "out": 39.24294715998273,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 12.166729650250701,
+   "out": 17.254127879286923,
+   "damage": [
+    "clicks",
+    "fine_crackle"
+   ]
+  },
+  {
+   "in": 5.213672439608276,
+   "out": 9.157967287128624,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 18.97567716635272,
+   "out": 18.975577220553056,
+   "damage": [
+    "real"
+   ]
+  },
+  {
+   "in": 0.07874738065091645,
+   "out": 5.231229593608755,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 10.049777320233488,
+   "out": 12.236968527853215,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 13.673198161064901,
+   "out": 14.853054618511976,
+   "damage": [
+    "clicks",
+    "pink",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 33.194961224478305,
+   "out": 24.65054291942428,
+   "damage": [
+    "crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 16.65666790863486,
+   "out": 16.57274011979558,
+   "damage": [
+    "fine_crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 16.644754318421775,
+   "out": 16.599698013441042,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 22.188265740806514,
+   "out": 25.516310080915403,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 0.3508100258806923,
+   "out": 7.9471552745182885,
+   "damage": [
+    "clicks",
+    "real"
+   ]
+  },
+  {
+   "in": 7.922124984373067,
+   "out": 15.11069167130762,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 7.5823282898406354,
+   "out": 12.688070413846413,
+   "damage": [
+    "crackle",
+    "fine_crackle",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 7.856902438000625,
+   "out": 15.113911869135135,
+   "damage": [
+    "crackle"
+   ]
+  },
+  {
+   "in": 9.306099452282604,
+   "out": 9.72193494473541,
+   "damage": [
+    "crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 10.77702862361532,
+   "out": 14.357309966636906,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "pink",
+    "scratch"
+   ]
+  },
+  {
+   "in": 29.256579187296246,
+   "out": 29.34580891726783,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 3.6365096231877643,
+   "out": 11.572731691884833,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 13.705144599670543,
+   "out": 14.36660525749118,
+   "damage": [
+    "crackle",
+    "fine_crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 12.926278287677679,
+   "out": 16.47698847812635,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 18.867875553915805,
+   "out": 21.952900099463083,
+   "damage": [
+    "clicks",
+    "crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 23.152652252991466,
+   "out": 23.566555992161025,
+   "damage": [
+    "clicks",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 11.918795512294832,
+   "out": 14.668002562459987,
+   "damage": [
+    "crackle",
+    "tape_hiss",
+    "scratch"
+   ]
+  },
+  {
+   "in": 3.4485816650615915,
+   "out": 9.78812870624142,
+   "damage": [
+    "crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": -1.4136072638522155,
+   "out": 5.4027864378910895,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 11.851817027819731,
+   "out": 11.722382180666957,
+   "damage": [
+    "crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 8.3974793826301,
+   "out": 14.09240173274159,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "tape_hiss",
+    "rumble"
+   ]
+  },
+  {
+   "in": 14.206906053299011,
+   "out": 16.60080766265297,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 8.916289918590477,
+   "out": 9.430860410267123,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 15.779712274184774,
+   "out": 16.24161976297509,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 16.761753825358284,
+   "out": 18.45543875814238,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "rumble"
+   ]
+  },
+  {
+   "in": 6.263379429577968,
+   "out": 6.249691274798305,
+   "damage": [
+    "pink",
+    "tape_hiss",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 14.466647728049065,
+   "out": 13.110719975851783,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 11.295604136881463,
+   "out": 13.4048790730889,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 7.401314788307635,
+   "out": 11.72155052096157,
+   "damage": [
+    "crackle",
+    "pink",
+    "rumble"
+   ]
+  },
+  {
+   "in": 14.337712043851738,
+   "out": 14.335017480375768,
+   "damage": [
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 6.627116545947807,
+   "out": 7.198748515005265,
+   "damage": [
+    "clicks",
+    "rumble"
+   ]
+  },
+  {
+   "in": 4.457540910045029,
+   "out": 9.503628538224097,
+   "damage": [
+    "clicks",
+    "pink",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 15.984113769706825,
+   "out": 19.01874076598206,
+   "damage": [
+    "fine_crackle",
+    "pink",
+    "tape_hiss",
+    "scratch"
+   ]
+  },
+  {
+   "in": 10.1320376021563,
+   "out": 10.680820887894669,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "tape_hiss",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 23.923932561208026,
+   "out": 24.046399974853653,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 9.041957310752665,
+   "out": 12.154991265664707,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 11.623901998486916,
+   "out": 18.033387974662006,
+   "damage": [
+    "clicks",
+    "crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 8.013417458077573,
+   "out": 8.66379903694223,
+   "damage": [
+    "crackle",
+    "fine_crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 8.93262381783229,
+   "out": 15.31891625404965,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 21.90357053124808,
+   "out": 21.415186928986373,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 15.946319102975275,
+   "out": 20.25076992007529,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 17.847648008408722,
+   "out": 25.576000011165107,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": -4.853450126258774,
+   "out": 1.66451642569203,
+   "damage": [
+    "clicks",
+    "crackle",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 2.1979676679172213,
+   "out": 8.559488054610512,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 1.8921131233415223,
+   "out": 8.272224874247675,
+   "damage": [
+    "clicks",
+    "crackle",
+    "rumble"
+   ]
+  },
+  {
+   "in": 21.84097615353362,
+   "out": 21.746447308901466,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 12.681976787093184,
+   "out": 18.053074074054738,
+   "damage": [
+    "crackle"
+   ]
+  },
+  {
+   "in": 13.057893386738186,
+   "out": 16.458979364286897,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 5.249603677578312,
+   "out": 12.251356340397521,
+   "damage": [
+    "crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 16.41852066906793,
+   "out": 16.95462360532429,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 14.413203883584666,
+   "out": 14.95364466089631,
+   "damage": [
+    "crackle",
+    "fine_crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 17.613485805238238,
+   "out": 19.473817931218527,
+   "damage": [
+    "fine_crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 9.14428334133231,
+   "out": 14.19956456680157,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 5.294328848935036,
+   "out": 6.288735069914879,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "pink",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 2.9341955334385665,
+   "out": 9.651577205427738,
+   "damage": [
+    "crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 14.38441992506312,
+   "out": 15.787340042270923,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 9.960438758069905,
+   "out": 16.581166923711486,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 17.071122577456443,
+   "out": 20.526643695993645,
+   "damage": [
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 2.9634599647095765,
+   "out": 4.768549221144105,
+   "damage": [
+    "clicks",
+    "crackle",
+    "rumble"
+   ]
+  },
+  {
+   "in": 27.809864175912477,
+   "out": 27.794785767100002,
+   "damage": [
+    "real"
+   ]
+  },
+  {
+   "in": 9.611342752791089,
+   "out": 16.970957769896067,
+   "damage": [
+    "clicks",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 4.650578797695407,
+   "out": 7.919799365362291,
+   "damage": [
+    "crackle",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 16.58980203881343,
+   "out": 16.733651664308063,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 15.404995669645842,
+   "out": 21.26809784965737,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle"
+   ]
+  },
+  {
+   "in": 13.912670883554213,
+   "out": 19.42840284067425,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 8.259078276102661,
+   "out": 11.165597705923178,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 26.136650540381137,
+   "out": 25.27415643336147,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle"
+   ]
+  },
+  {
+   "in": 1.58832939411309,
+   "out": 8.728342169527469,
+   "damage": [
+    "clicks",
+    "crackle"
+   ]
+  },
+  {
+   "in": 23.866382330879688,
+   "out": 22.133408111164655,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 8.094392305463124,
+   "out": 16.542112543713223,
+   "damage": [
+    "clicks",
+    "crackle"
+   ]
+  },
+  {
+   "in": 8.016282076100445,
+   "out": 15.611189303530404,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 14.956059099587563,
+   "out": 21.496857411479425,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 17.03081221659331,
+   "out": 20.39388809180231,
+   "damage": [
+    "crackle",
+    "fine_crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 9.926250262804277,
+   "out": 13.790146659424579,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "rumble"
+   ]
+  },
+  {
+   "in": 12.141863679460567,
+   "out": 15.848184828120742,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 3.6756506527004857,
+   "out": 10.99231710886693,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 26.29712443352333,
+   "out": 25.801083369936464,
+   "damage": [
+    "clicks",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 15.305209870175418,
+   "out": 16.823776150784525,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 14.117998566741532,
+   "out": 18.57232520616868,
+   "damage": [
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 27.000133467818635,
+   "out": 29.429421662471896,
+   "damage": [
+    "crackle",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 20.154418900696015,
+   "out": 20.161664653372956,
+   "damage": [
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 7.367418801418882,
+   "out": 14.106623856348035,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "rumble"
+   ]
+  },
+  {
+   "in": 4.575155968047797,
+   "out": 12.23718871672175,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 13.697271447247442,
+   "out": 17.45863673173296,
+   "damage": [
+    "crackle",
+    "fine_crackle",
+    "rumble"
+   ]
+  },
+  {
+   "in": 4.994255425100632,
+   "out": 12.074809446848588,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle"
+   ]
+  },
+  {
+   "in": 8.609279291929404,
+   "out": 9.347880006387067,
+   "damage": [
+    "crackle",
+    "fine_crackle",
+    "real"
+   ]
+  },
+  {
+   "in": 6.128634222659867,
+   "out": 7.09768913356105,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 7.595584281040212,
+   "out": 10.576842108525868,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 6.8753210946720955,
+   "out": 12.904298524171619,
+   "damage": [
+    "pink",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 16.516963917880187,
+   "out": 22.85360510858844,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 5.413264499835707,
+   "out": 9.610610297048964,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 11.686590187026606,
+   "out": 14.526837054237857,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 0.23790180875375377,
+   "out": 1.1693919925302128,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "rumble",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 11.114271852851832,
+   "out": 15.967371143429025,
+   "damage": [
+    "crackle"
+   ]
+  },
+  {
+   "in": 13.679288108478344,
+   "out": 18.629701544002494,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "rumble"
+   ]
+  },
+  {
+   "in": 7.2727560929301145,
+   "out": 10.233114488975746,
+   "damage": [
+    "crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 5.997272770060303,
+   "out": 7.805937234456289,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 25.53163620251629,
+   "out": 25.514829917565635,
+   "damage": [
+    "rumble"
+   ]
+  },
+  {
+   "in": 12.258898231189884,
+   "out": 17.88006885966454,
+   "damage": [
+    "crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 6.984319581449042,
+   "out": 13.528316153992323,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 19.93939092307259,
+   "out": 25.565215597802258,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss",
+    "scratch"
+   ]
+  },
+  {
+   "in": 11.930565011309039,
+   "out": 17.397089121215938,
+   "damage": [
+    "crackle"
+   ]
+  },
+  {
+   "in": 9.464254100106634,
+   "out": 11.38295526808841,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 15.29313148523018,
+   "out": 16.33825647637005,
+   "damage": [
+    "clicks",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 14.67713693749796,
+   "out": 19.918080225818972,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 6.338788285039034,
+   "out": 6.3906377890910875,
+   "damage": [
+    "clicks",
+    "fine_crackle",
+    "pink",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 18.71472256969574,
+   "out": 17.67172048156369,
+   "damage": [
+    "fine_crackle",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 12.088619116440029,
+   "out": 17.544174881632593,
+   "damage": [
+    "clicks",
+    "rumble"
+   ]
+  },
+  {
+   "in": 7.170687951690631,
+   "out": 12.927376924541264,
+   "damage": [
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 13.902279106261414,
+   "out": 19.03859995746725,
+   "damage": [
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 36.81293702134897,
+   "out": 35.715032267792274,
+   "damage": [
+    "pink"
+   ]
+  },
+  {
+   "in": 27.014602030953753,
+   "out": 26.01029897973143,
+   "damage": [
+    "fine_crackle"
+   ]
+  },
+  {
+   "in": 17.525247479107385,
+   "out": 21.360380894922603,
+   "damage": [
+    "clicks"
+   ]
+  },
+  {
+   "in": 19.810828710788094,
+   "out": 24.623028561744963,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 24.903985031829038,
+   "out": 26.093979805430394,
+   "damage": [
+    "clicks",
+    "real"
+   ]
+  },
+  {
+   "in": 21.521657705690128,
+   "out": 20.309047001972385,
+   "damage": [
+    "fine_crackle",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 21.540187018086698,
+   "out": 20.377188235407072,
+   "damage": [
+    "crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 23.946535961747735,
+   "out": 29.42428434640682,
+   "damage": [
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 5.262824306065426,
+   "out": 9.529087241346923,
+   "damage": [
+    "clicks",
+    "scratch"
+   ]
+  },
+  {
+   "in": 15.272164239171689,
+   "out": 17.45396432724886,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 20.478428947184835,
+   "out": 19.179584698173034,
+   "damage": [
+    "fine_crackle",
+    "pink",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 4.168195528032549,
+   "out": 11.748446228453444,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 8.819891668987317,
+   "out": 11.130191129186734,
+   "damage": [
+    "clicks",
+    "crackle",
+    "scratch",
+    "real"
+   ]
+  },
+  {
+   "in": 2.380794236040648,
+   "out": 3.816153840557259,
+   "damage": [
+    "clicks",
+    "crackle",
+    "fine_crackle",
+    "pink",
+    "tape_hiss",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 16.222766678729677,
+   "out": 18.12566578226776,
+   "damage": [
+    "clicks",
+    "pink",
+    "real"
+   ]
+  },
+  {
+   "in": 22.592501685769392,
+   "out": 21.62605065923656,
+   "damage": [
+    "clicks",
+    "crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 6.010431983855835,
+   "out": 7.460711409792033,
+   "damage": [
+    "crackle",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 24.355578374036785,
+   "out": 25.581691133453972,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 21.808159067161185,
+   "out": 21.810054916172103,
+   "damage": [
+    "pink",
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 6.402305492274786,
+   "out": 10.404330349610792,
+   "damage": [
+    "clicks",
+    "crackle",
+    "pink"
+   ]
+  },
+  {
+   "in": 12.62800550030223,
+   "out": 13.777278648812318,
+   "damage": [
+    "clicks",
+    "rumble"
+   ]
+  },
+  {
+   "in": 4.586684227005822,
+   "out": 7.182203503809257,
+   "damage": [
+    "clicks",
+    "pink",
+    "rumble"
+   ]
+  },
+  {
+   "in": 13.206013203760335,
+   "out": 17.806058234726414,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 1.6547956569498705,
+   "out": 1.6316224179802448,
+   "damage": [
+    "rumble",
+    "real"
+   ]
+  },
+  {
+   "in": 8.875501064483345,
+   "out": 14.990412453776925,
+   "damage": [
+    "clicks",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 15.704512489597304,
+   "out": 17.106533968065044,
+   "damage": [
+    "clicks",
+    "pink",
+    "tape_hiss"
+   ]
+  },
+  {
+   "in": 18.122290236598236,
+   "out": 18.273338094046604,
+   "damage": [
+    "pink",
+    "tape_hiss",
+    "real"
+   ]
+  },
+  {
+   "in": 6.61720906319378,
+   "out": 8.401174206998077,
+   "damage": [
+    "clicks",
+    "real"
+   ]
+  }
+ ],
+ "si_sdr_in": 12.68341564131823,
+ "si_sdr_out": 15.634276765930972,
+ "si_sdr_improvement": 2.950861124612741,
+ "transparency_mean": 41.80477753028619,
+ "transparency_worst": 22.73837420580346
+}

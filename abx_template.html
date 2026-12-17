@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LvW-DeCrackle blind listening test</title>
+<style>
+  :root { color-scheme: light dark; font: 16px/1.5 system-ui, sans-serif; }
+  body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+  .row { display: flex; gap: .75rem; flex-wrap: wrap; margin: 1rem 0; }
+  button { font: inherit; padding: .6rem 1.1rem; border-radius: .5rem; border: 1px solid currentColor; background: none; cursor: pointer; }
+  button[aria-pressed="true"] { background: CanvasText; color: Canvas; }
+  .choice button { font-weight: 600; }
+  progress { width: 100%; }
+  #done table { border-collapse: collapse; width: 100%; }
+  #done td, #done th { border-bottom: 1px solid #8884; padding: .3rem; text-align: left; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>Blind listening test</h1>
+<p>Each of the 12 clips comes in two versions: the original digitized record or tape, and the same audio through
+LvW-DeCrackle. Which is which is random for every clip. Switch between 1 and 2 as often as you like, then pick the one
+you would rather listen to. Headphones help.</p>
+<div id="test">
+  <p><strong id="title"></strong></p>
+  <progress id="prog" max="12" value="0"></progress>
+  <div class="row" role="group" aria-label="Versions">
+    <button id="p1" aria-pressed="false">Play 1</button>
+    <button id="p2" aria-pressed="false">Play 2</button>
+    <button id="stop">Stop</button>
+  </div>
+  <div class="row choice" role="group" aria-label="Your choice">
+    <button id="c1">I prefer 1</button>
+    <button id="c2">I prefer 2</button>
+  </div>
+  <p><button id="restart" type="button">Start over</button></p>
+</div>
+<div id="done" hidden>
+  <h2 id="score"></h2>
+  <p id="verdict"></p>
+  <p><button id="save">Download results (JSON)</button></p>
+  <table><thead><tr><th>#</th><th>Source</th><th>You preferred</th></tr></thead><tbody id="rows"></tbody></table>
+</div>
+<script>
+const TRIALS = /*TRIALS*/[];
+const KEY = "lvw-decrackle-abx-v1";
+let st = JSON.parse(localStorage.getItem(KEY) || "null");
+if (!st || st.n !== TRIALS.length) {
+  const r = new Uint8Array(TRIALS.length); crypto.getRandomValues(r);
+  st = { n: TRIALS.length, modelIs: Array.from(r, (v) => 1 + (v & 1)), picks: [], started: new Date().toISOString() };
+}
+const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+const audio = { 1: new Audio(), 2: new Audio() };
+let playing = 0;
+function load(i) {
+  const m = st.modelIs[i], file = (v) => `clips/${String(i).padStart(2, "0")}_${v}.wav`;
+  audio[m].src = file("model"); audio[3 - m].src = file("in");
+  for (const a of Object.values(audio)) { a.loop = true; a.load(); }
+  document.getElementById("title").textContent = `Clip ${i + 1} of ${TRIALS.length}`;
+  document.getElementById("prog").value = i;
+  stop();
+}
+function play(k) {
+  const other = audio[3 - k], t = playing ? audio[playing].currentTime : 0;
+  other.pause(); audio[k].currentTime = t; audio[k].play(); playing = k;
+  document.getElementById("p1").setAttribute("aria-pressed", k === 1);
+  document.getElementById("p2").setAttribute("aria-pressed", k === 2);
+}
+function stop() {
+  for (const a of Object.values(audio)) a.pause();
+  playing = 0;
+  document.getElementById("p1").setAttribute("aria-pressed", false);
+  document.getElementById("p2").setAttribute("aria-pressed", false);
+}
+function choose(k) {
+  const i = st.picks.length;
+  st.picks.push({ clip: i, chose: k, model: k === st.modelIs[i], at: new Date().toISOString() });
+  save();
+  next();
+}
+function next() {
+  if (st.picks.length < TRIALS.length) return load(st.picks.length);
+  stop();
+  document.getElementById("test").hidden = true;
+  document.getElementById("done").hidden = false;
+  const won = st.picks.filter((p) => p.model).length;
+  document.getElementById("score").textContent = `You preferred the model in ${won} of ${TRIALS.length} clips`;
+  document.getElementById("verdict").textContent = won >= 9 ? "Gate passed (9 or more)." : "Gate not passed (needs 9 or more).";
+  document.getElementById("rows").innerHTML = st.picks.map((p) =>
+    `<tr><td>${p.clip + 1}</td><td>${TRIALS[p.clip].id.replace(/</g, "&lt;")}</td><td>${p.model ? "model" : "original"}</td></tr>`).join("");
+}
+document.getElementById("p1").onclick = () => play(1);
+document.getElementById("p2").onclick = () => play(2);
+document.getElementById("stop").onclick = stop;
+document.getElementById("c1").onclick = () => choose(1);
+document.getElementById("c2").onclick = () => choose(2);
+document.getElementById("restart").onclick = () => { localStorage.removeItem(KEY); location.reload(); };
+document.getElementById("save").onclick = () => {
+  const blob = new Blob([JSON.stringify({ ...st, trials: TRIALS, finished: new Date().toISOString() }, null, 1)], { type: "application/json" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "abx-results.json"; a.click();
+};
+addEventListener("keydown", (e) => { if (e.key === "1") play(1); if (e.key === "2") play(2); if (e.key === " ") { e.preventDefault(); stop(); } });
+next();
+</script>
+</body>
+</html>

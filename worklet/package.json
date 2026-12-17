@@ -1,0 +1,7 @@
+{
+  "name": "lvw-decrackle-worklet",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "test": "node test/parity.mjs && node test/bench.mjs && node test/cpu.mjs" },
+  "devDependencies": { "playwright": "1.58.2" }
+}

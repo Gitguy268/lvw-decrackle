@@ -1,0 +1,10 @@
+torch==2.15.0
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
+onnx==1.23.2
+onnxruntime==1.32.0
+onnxconverter-common==1.16.0
+onnxscript==0.7.2
+huggingface_hub
+safetensors

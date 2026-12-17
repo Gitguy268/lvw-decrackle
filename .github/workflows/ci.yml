@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Scripts compile
+        run: python -m py_compile *.py
+
+      - name: Model self-check (pass-through at start, streaming step equals offline)
+        run: |
+          pip install -q numpy==2.5.5 scipy==1.18.1 torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+          python model.py
+
+  worklet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Published reference audio
+        run: |
+          pip install -q huggingface_hub
+          hf download Lucasgitguy-co/LvW-DeCrackle reference/ref_in.f32 reference/ref_out.f32 --local-dir hfref
+          mkdir -p export && cp hfref/reference/*.f32 export/
+
+      - name: The worklet module gives the output PyTorch gave
+        run: node worklet/test/parity.mjs
+
+      - name: Kernel speed (informational)
+        run: node worklet/test/bench.mjs

@@ -1,0 +1,28 @@
+LvW-DeCrackle
+Copyright 2026 Lucas Van De Weerd
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Method
+  The model design follows ideas from DeepFilterNet (Schröter et al., ERB gains plus a deep filter on the
+  low bins; MIT/Apache-2.0) and GTCRN (Rong et al., a tiny streaming enhancement network; MIT). No code
+  from either project is used. The click detector in dsp.py follows the AR-residual method of Vaseghi and
+  Rayner / Godsill and Rayner; the baseline is a textbook median-filter declicker.
+
+Training data
+  No audio is in this repository or in the model. fetch_sources.py downloads it; every file, creator and
+  licence is listed in ATTRIBUTION.md.
+  - Clean music: archive.org uploads under CC0 or CC BY (2.5, 3.0, 4.0), Musopen recordings marked public
+    domain, and GuitarSet (Xi, Bittner, Pauwels, Ye and Bello, ISMIR 2018, CC BY 4.0), as selected by
+    audiocheck-transcode (https://github.com/Gitguy268/audiocheck-transcode).
+  - Real vinyl noise: "1812@33" by file under toner, hazard records hr078 (2014), run-out grooves of 12 LPs,
+    CC0, https://archive.org/details/hr078.
+  - Tape hiss, crackle and surface noise: Freesound previews under CC0 (https://freesound.org).
+  - Synthetic damage made by dsp.py (Apache License 2.0).
+
+Evaluation data (not used for training)
+  Wikimedia Commons recordings marked public domain, CC0 or CC BY, and archive.org 78 rpm transfers by The
+  Popular Jazz Archive (CC0) of recordings from 1925 or earlier.
+
+Runtime
+  worklet/kernel/matvec.wat is hand-written WebAssembly, assembled with Binaryen's wasm-opt (Apache-2.0).
