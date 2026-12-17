@@ -143,3 +143,16 @@
   each click (must drop 6 dB). Vinyl: npm run verify passes (607 tests, single-file build) + new
   scripts/check-clean-rip.js 3/3 in Chromium (10 s file cleaned in 642 ms). Cassette: lint, format, tsc, spec,
   379 tests, builds + check-clean-rip.js 3/3. bumva: tsc, 41 tests, build.
+
+## 2026-12-17, published (gate FAILED: synthetic 5.35 < 6, 8/60 clean clips under 30 dB; ABX pending)
+
+- Hugging Face: https://huggingface.co/Lucasgitguy-co/LvW-DeCrackle (public; safetensors, 3 ONNX, worklet,
+  reference audio, eval JSON, ATTRIBUTION, NOTICE). GitHub: https://github.com/Gitguy268/lvw-decrackle (public,
+  CI green on main: py_compile, model self-check, worklet parity against the HF reference audio).
+- PRs (not merged), branches `decrackle` rebased on the current main:
+  vinyl https://github.com/Gitguy268/ultra-realistic-vinyl-player/pull/40,
+  cassette https://github.com/Gitguy268/ultra-realistic-cassette-deck/pull/29,
+  bumva https://github.com/Gitguy268/bumva/pull/8.
+  Vinyl and cassette main already fail tsc (music-metadata `genre` -> `genres`); the cassette main also fails 13
+  NOTICE tests after dependency bumps. Both are noted in the PRs and are not from this work.
+- Still open: the blind listening test (abx/index.html, local only: open it, answer 12, download the JSON).
